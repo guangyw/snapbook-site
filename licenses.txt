@@ -1,6 +1,6 @@
 Snapbook
 
-Adapted from nflverse play-by-play (https://github.com/nflverse/nflverse-data/releases/tag/pbp, CC BY 4.0) and FTN Data charting and participation via nflverse (https://nflreadr.nflverse.com/reference/load_ftn_charting.html, CC BY-SA 4.0). Snapbook’s adaptation includes summaries, comparisons and annotations. https://creativecommons.org/licenses/by/4.0/ https://nflreadr.nflverse.com/reference/load_participation.html The adapted dataset is offered under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/ . Linked media belong to their respective publishers. No official affiliation.
+Adapted from nflverse play-by-play (https://github.com/nflverse/nflverse-data/releases/tag/pbp, CC BY 4.0) and FTN Data charting and participation via nflverse (https://nflreadr.nflverse.com/reference/load_ftn_charting.html, CC BY-SA 4.0). Snapbook’s adaptation includes summaries, comparisons and annotations. https://creativecommons.org/licenses/by/4.0/ https://nflreadr.nflverse.com/reference/load_participation.html The adapted dataset is offered under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/ . No official affiliation.
 
 
 ANTON
