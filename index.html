@@ -7,7 +7,7 @@
 <meta name="color-scheme" content="dark">
 <meta name="description" content="Every team. Every snap. Every adjustment. Study NFL formations, search plays, compare team tendencies and explore annotated football film with Snapbook.">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; script-src 'self'; style-src 'self' 'unsafe-inline'; object-src 'none'; connect-src 'self' https://ikdzqdojhj.execute-api.us-east-1.amazonaws.com https://cognito-idp.us-east-1.amazonaws.com; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; script-src 'self' 'sha256-/FO1CSJsvC65IxqZRl3Yb/1XKwgVzucXZqBY8julE7A='; style-src 'self' 'unsafe-inline'; object-src 'none'; connect-src 'self' https://ikdzqdojhj.execute-api.us-east-1.amazonaws.com https://cognito-idp.us-east-1.amazonaws.com https://westus2-2.in.applicationinsights.azure.com; base-uri 'none'; form-action 'none'">
 <meta property="og:title" content="Snapbook — The living playbook of professional football">
 <meta property="og:type" content="website">
 <meta property="og:description" content="Every team. Every snap. Every adjustment. Explore plays, team tendencies and film studies from all 32 teams.">
@@ -18,13 +18,36 @@
 <meta property="og:url" content="https://thesnapbook.com/">
 <meta name="twitter:card" content="summary_large_image">
 <title>Snapbook — The living playbook of professional football</title>
-<link rel="icon" href="./assets/icon.png?v=8822757edfe0" type="image/png">
-<link rel="apple-touch-icon" href="./assets/icon.png?v=8822757edfe0">
+<link rel="icon" href="./assets/icon.png?v=9decb1453370" type="image/png">
+<link rel="apple-touch-icon" href="./assets/icon.png?v=9decb1453370">
 <link rel="canonical" href="https://thesnapbook.com/">
 <link rel="preload" as="font" type="font/woff2" href="./assets/anton.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="./assets/inter.woff2" crossorigin>
-<link rel="stylesheet" href="./styles.css?v=8822757edfe0" integrity="sha256-Yf8G4vKYjL0f0Q9n0Gh3lO7BQ9K5Df5gOMy/8HiVz9M=">
-<script defer src="./site.js?v=8822757edfe0" integrity="sha256-+qoXTPWnOHK+CuGo6e2XS8vQy4Rcne32EPbI9iHzs+c="></script>
+<link rel="stylesheet" href="./styles.css?v=9decb1453370" integrity="sha256-Yf8G4vKYjL0f0Q9n0Gh3lO7BQ9K5Df5gOMy/8HiVz9M=">
+<script defer src="./site.js?v=9decb1453370" integrity="sha256-LJ8vv+KtGS/9Q/jJmNBgf1fj9NH4tQ9FYnI0VlD2Bic="></script>
+<script id="web-count">
+// One anonymous count per visible website document, excluding automated visits.
+// The fixed client routing key is public. Nothing here reads the app or browser storage.
+if(location.origin==='https://thesnapbook.com'&&['/','/index.html'].includes(location.pathname)&&self===top){
+ const count=()=>{
+  if(document.hidden)return
+  document.removeEventListener('visibilitychange',count)
+  if(navigator.webdriver||navigator.globalPrivacyControl||navigator.doNotTrack==='1'||window.doNotTrack==='1')return
+  const body=JSON.stringify({
+   name:'Microsoft.ApplicationInsights.Metric',
+   iKey:'4676d2bb-8475-419f-8b33-80aae3119358',
+   time:new Date(Math.floor(Date.now()/300000)*300000).toISOString(),
+   tags:{'ai.location.ip':'0.0.0.0'},
+   data:{baseType:'MetricData',baseData:{ver:2,metrics:[{name:'WebsiteLoads',kind:1,count:1,value:1,min:1,max:1,stdDev:0}]}}
+  })
+  fetch('https://westus2-2.in.applicationinsights.azure.com/v2/track',{
+   method:'POST',body,credentials:'omit',referrerPolicy:'no-referrer',redirect:'error',cache:'no-store',keepalive:true
+  }).catch(()=>{})
+ }
+ if(document.hidden)document.addEventListener('visibilitychange',count)
+ else count()
+}
+</script>
 </head>
 <body>
 <a href="#content" class="skip">Skip to content</a>
