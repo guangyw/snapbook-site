@@ -1,0 +1,617 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0a111e">
+<meta name="color-scheme" content="dark">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Get help with Snapbook on iPhone and the web. Find a saved play, sync your notes, change your favorite team or manage your account.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; font-src 'self'; img-src 'self'; style-src 'sha256-GBPZ4Gs0ecLhF9zxHXskPWvey6JV5FYeBG2RYBcgF8U='; script-src 'sha256-vfhgYVRxtQE5sFjWoxJP88HHJQsIoLKSjceDnerL9mg='; base-uri 'none'; form-action 'none'">
+<title>Snapbook Support · iPhone and web</title>
+<link rel="icon" href="../assets/icon.png" type="image/png">
+<link rel="apple-touch-icon" href="../assets/icon.png">
+<link rel="canonical" href="https://thesnapbook.com/support/">
+<style>
+@font-face{font-family:Inter;src:url('../assets/inter.woff2') format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:Anton;src:url('../assets/anton.woff2') format('woff2');font-display:swap}
+@font-face{font-family:Archivo;src:url('../assets/archivo.woff2') format('woff2');font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+@font-face{font-family:Plex;src:url('../assets/mono.woff2') format('woff2');font-weight:500;font-display:swap}
+:root{color-scheme:dark;--gold:#ffd249;--text:#f7f7f4;--soft:#c1cee2;--muted:#aebbd0;--rule:#2b3a51;--panel:#131e30;--ink:#0a111e;--paper:#fff9e8;--face:Anton,Impact,sans-serif;--mono:Plex,monospace;font:100%/1.55 Inter,system-ui,sans-serif;color:var(--text);background:var(--ink);font-synthesis:none;-webkit-font-smoothing:antialiased;scroll-padding-block-start:20px}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body,h1,h2,h3,p{margin:0}
+a{color:var(--gold);text-underline-offset:.22em;text-decoration-thickness:1px}
+a:hover{color:var(--paper)}
+button,input,textarea,select{font:inherit;color:inherit}
+button,summary,select{cursor:pointer}
+button{border:none;background:none;padding:0}
+:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+::selection{color:var(--ink);background:var(--gold)}
+svg,img{display:block}
+h1,h2{font-family:var(--face);font-weight:400;letter-spacing:.005em;text-transform:uppercase;line-height:1.12;color:var(--paper)}
+.wrap{width:min(88%,1160px);margin-inline:auto;padding-inline:env(safe-area-inset-left) env(safe-area-inset-right)}
+.skip{position:fixed;top:12px;max-width:calc(100% - 20px);left:10px;z-index:10;border-radius:6px;padding:.6rem;background:var(--gold);color:var(--ink)}
+.skip:not(:focus){clip-path:inset(50%)}
+.skip:focus{color:var(--ink)}
+.sr{position:absolute;overflow:hidden;clip-path:inset(50%);width:1px;height:1px;white-space:nowrap}
+.ico{width:21px;height:21px;flex:none;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linejoin:round;stroke-linecap:round}
+header{border-bottom:1px solid #26334a;background:var(--ink)}
+header .wrap,.brand,.toplinks,.toplinks a,.back,.label,.searchbox,.row,.footlinks,.copy{display:flex;align-items:center}
+header .wrap{min-height:74px;justify-content:space-between;flex-wrap:wrap;gap:0 18px;padding-block:5px}
+header .brand{min-height:44px}
+.brand{gap:9px;padding-right:.09em;color:var(--text);text-decoration:none;font:900 1.5rem/1 Archivo,Arial,sans-serif;font-variation-settings:'wdth' 88,'wght' 910;letter-spacing:-.044em;text-transform:uppercase}
+.brand span{transform:skewX(-5deg);display:block;padding-right:2px}
+.brand img{width:36px;height:auto}
+.toplinks{gap:0 32px;flex-wrap:wrap}
+.toplinks a{font-size:.8875rem;font-weight:560;text-decoration:none;color:var(--soft);min-height:44px;gap:9px}
+.toplinks .back{color:var(--gold)}
+.toplinks a:hover,.back:hover{color:var(--paper)}
+.toplinks .ico{width:17px;height:17px}
+.hero{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(111deg,#0c192d 15%,#102142 70%,#0d1d38);border-bottom:1px solid #354465}
+.hero .wrap{position:relative}
+.intro{position:relative;z-index:1;width:56%;padding:52px 0 57px}
+.label{font:500 .75rem/1.5 var(--mono);text-transform:uppercase;letter-spacing:.105em;color:#dce5f8;gap:12px}
+.label:before{content:"";width:23px;height:12px;transform:skewX(-27deg);background:repeating-linear-gradient(90deg,var(--gold) 0 5px,transparent 5px 9px);margin-left:3px}
+h1{font-size:clamp(3rem,5.15vw,4.68rem);line-height:1.1;letter-spacing:-.006em;margin:18px 0 30px}
+h1 em{font-style:normal;color:var(--gold)}
+.headset{position:absolute;z-index:0;right:-6.85%;height:100%;width:58%;top:0;overflow:visible;pointer-events:none}
+.searchbox{position:relative;max-width:35.75rem;gap:15px;min-height:58px;padding:0 14px 0 19px;border:1px solid #f7f8fc;background:#fafbff;color:#0a162a;border-radius:9px;box-shadow:0 5px 20px #050a1636}
+.searchbox:focus-within{outline:3px solid var(--gold);outline-offset:4px}
+.searchbox .ico{width:23px;height:23px;stroke-width:2}
+input[type=search]{background:transparent;border:0;padding:14px 0;outline:none;flex:1;min-width:0;width:100%;font-weight:490;appearance:none}
+input[type=search]::-webkit-search-cancel-button{display:none}
+input::placeholder{color:#53617a;opacity:1}
+kbd{font:500 .875rem/1 var(--mono);padding:5px 8px;border:1px solid #c8d0dc;border-radius:5px;color:#42516a}
+#clear{min-width:44px;min-height:44px;display:grid;place-items:center;margin-right:-8px}
+#clear:focus-visible{outline-color:#1e50b8;outline-offset:-3px}
+.layout{display:grid;grid-template-columns:minmax(218px,25%) minmax(0,1fr);gap:clamp(48px,7vw,105px);padding:48px 0 64px}
+#topics{display:block}
+.caption{font:500 .77rem/1.5 var(--mono);letter-spacing:.105em;color:var(--muted);text-transform:uppercase;margin:5px 0 18px}
+.row{gap:14px;padding:13px 15px;margin:4px 0;color:var(--soft);border-radius:7px;line-height:1.4;min-height:49px;font-size:.96rem;font-weight:550;letter-spacing:-.015em;text-decoration:none}
+.row:hover{background:var(--panel)}
+.row[aria-current]{color:var(--gold);background:#192942;box-shadow:inset 3px 0 var(--gold);font-weight:665}
+#topic-picker{display:none}
+.answers h2{font-size:clamp(1.75rem,2.4vw,2.15rem);margin-bottom:23px}
+.answers{max-width:100%;min-width:0}
+#browse[hidden]+.answers{grid-column:1/-1;width:min(100%,820px);justify-self:center}
+details{border-top:1px solid var(--rule);scroll-margin-top:16px}
+#questions{border-bottom:1px solid var(--rule)}
+summary{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:68px;padding:20px 4px 20px 0;font-size:clamp(1rem,1.24vw,1.12rem);line-height:1.45;font-weight:610;letter-spacing:-.02em;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";width:18px;height:18px;flex:none;color:#b9c8de;background:linear-gradient(currentColor,currentColor) center/100% 2px no-repeat,linear-gradient(currentColor,currentColor) center/2px 100% no-repeat}
+summary:hover,summary:hover::after,details[open] summary{color:var(--gold)}
+details[open] summary::after{background-size:100% 2px,0 0;color:var(--gold)}
+details[open] summary{padding-bottom:12px;margin-bottom:14px}
+summary:focus-visible{border-radius:3px;outline-offset:2px}
+details a:not(.permalink):focus-visible{outline-offset:1px}
+details[open]{padding-bottom:24px}
+details p,details ol,details ul,#empty p,.report p{color:var(--soft);font-size:1rem;line-height:1.68;letter-spacing:-.012em;max-width:44em;overflow-wrap:anywhere}
+details p+p,details ol+p,details ul+p{margin-top:10px}
+details strong,.report strong{color:var(--text);font-weight:655}
+details ol{padding-left:23px;margin:0 0 10px}
+details ul{padding-left:23px;margin:10px 0}
+details li+li{margin-top:6px}
+details li::marker{color:var(--gold);font-weight:640}
+#empty{padding:24px 0}
+#empty button,.copy{font-weight:630;color:var(--gold);min-height:44px;gap:8px}
+#empty button{margin-top:7px}
+.copy:hover,#empty button:hover{color:var(--paper)}
+.copy .ico{width:18px}
+.report{display:grid;grid-template-columns:50px minmax(0,1fr);align-items:start;gap:20px;border:1px solid #2d405c;border-radius:12px;background:#111e32;padding:26px;margin-top:40px;scroll-margin-top:20px}
+.report .badge{background:#223b65;border-radius:50%;width:50px;height:50px;display:grid;place-items:center;color:#c1d8ff}
+.badge .ico{width:26px;height:26px}
+.report h2{font:720 1.28rem/1.35 Inter,system-ui,sans-serif;letter-spacing:-.025em;text-transform:none;margin:0 0 8px}
+.report p{font-size:.9375rem}
+.report p+p{margin-top:10px}
+.report textarea{width:100%;border:1px solid #405574;background:var(--ink);padding:12px;border-radius:6px;margin-top:10px;font-size:1rem;resize:vertical}
+.report .copy{font-size:.9375rem;margin-top:6px}
+.permalink{display:inline-flex;align-items:center;gap:6px;min-height:44px;margin-top:5px;font-size:.9rem;font-weight:590}
+#copied{color:var(--gold);font-size:.875rem}
+footer{border-top:1px solid var(--rule);background:#080f1b}
+footer .wrap{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;padding-block:36px 44px}
+footer .brand{font-size:1.25rem}
+footer .brand img{width:30px}
+.footlinks{gap:10px 27px;flex-wrap:wrap}
+.footlinks a{display:flex;align-items:center;min-height:44px;text-decoration:none;color:var(--muted);font-size:.86rem}
+.footlinks a:hover{color:var(--gold)}
+@media(min-width:1600px){.hero::after{content:"";position:absolute;inset:0 0 0 calc(50% + 620px);background:linear-gradient(90deg,transparent,#0d1d38 190px);pointer-events:none}}
+@media(max-width:950px){
+ .wrap{width:90%}
+ .intro{padding:43px 0 45px}
+ .layout{gap:36px;padding-top:39px}
+ .row{font-size:.91rem;padding-inline:12px;gap:11px}
+ .toplinks{gap:0 22px}
+ .headset{right:-7%;width:56%}
+}
+@media(max-width:760px){
+ .wrap{width:calc(100% - 40px)}
+ header .wrap{min-height:64px}
+ .brand{font-size:1.3rem;gap:7px}
+ .brand img{width:31px}
+ .toplinks a:not(.back){display:none}
+ .toplinks .back{font-size:.83rem;gap:6px}
+ .intro{width:100%;padding:31px 0}
+ .label{font-size:.68rem;gap:9px}
+ .label:before{height:10px}
+ h1{font-size:clamp(2.65rem,7.3vw,3.3rem);margin:14px 0 25px;max-width:59%}
+ h1 span{display:block}
+ .headset{height:calc(100% - 96px);width:65%;right:-8%;top:6px}
+ /* Leave the route clear of the question mark as the reader enlarges the heading. */
+ @container (max-width:20rem){.headset{width:55%}}
+ .searchbox{max-width:none;min-height:52px;padding-left:14px;gap:10px}
+ .searchbox .ico{width:20px}
+ kbd{display:none}
+ .layout{display:block;padding:24px 0 41px}
+ #topics{display:none}
+ #topic-picker{display:flex;align-items:center;position:relative;margin-bottom:27px}
+ #topic-picker select{min-width:0;width:100%;appearance:none;background:var(--panel);border:1px solid #40516d;border-radius:7px;min-height:50px;padding:10px 37px 10px 14px;font-size:1rem;font-weight:580}
+ #topic-picker .ico{position:absolute;right:14px;pointer-events:none;color:var(--gold)}
+ .answers h2{font-size:1.62rem;margin-bottom:15px}
+ summary{padding:17px 2px 17px 0;min-height:62px;gap:15px}
+ summary::after{width:16px;height:16px}
+ details p,details ol{font-size:.97rem}
+ .report{grid-template-columns:minmax(0,1fr);gap:0;padding:20px;margin-top:30px}
+ .report .badge{display:none}
+ .report h2{font-size:1.16rem;margin:0 0 8px}
+ footer .wrap{padding-block:26px calc(32px + env(safe-area-inset-bottom))}
+ .footlinks{gap:0 21px}
+}
+@media(max-width:400px){
+ .wrap{width:calc(100% - 32px)}
+ .toplinks .back{font-size:.775rem}
+ .brand{font-size:1.15rem}
+ .brand img{width:27px}
+ h1{font-size:clamp(2.12rem,10.4vw,2.6rem)}
+ .headset{right:-10%;width:67%}
+ .searchbox{padding-right:7px;gap:8px}
+ #clear{margin-right:0}
+}
+/* Make room for large text without clipping controls or painting art behind the title. */
+.hero .wrap,header .wrap{container-type:inline-size}
+summary,.row,.report,#empty,.answers h2{overflow-wrap:anywhere}
+@container (max-width:34rem){
+ .toplinks a:not(.back){display:none}
+}
+@container (max-width:17rem){
+ .headset{display:none}
+ h1{max-width:100%;font-size:2rem}
+ h1 span{display:inline}
+ .toplinks .back{min-height:44px}
+}
+@media(prefers-reduced-motion:no-preference){a,summary,button{transition:color .14s,background-color .14s}}
+@media(forced-colors:active){.row[aria-current]{outline:2px solid Highlight}summary::after{content:"+";background:none}details[open] summary::after{content:"−"}}
+</style>
+</head>
+<body>
+<a class="skip" href="#answers">Skip to questions</a>
+<svg aria-hidden="true" width="0" height="0" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="arr" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+<symbol id="star" viewBox="0 0 24 24"><path d="m12 2 3.1 6.6 7.2.9-5.3 5.1 1.3 7.1-6.3-3.5-6.3 3.5L7 14.6 1.7 9.5l7.2-.9Z"/></symbol>
+<symbol id="user" viewBox="0 0 24 24"><circle cx="12" cy="7.5" r="4"/><path d="M4 21v-2a7 6 0 0 1 7-6h2a7 6 0 0 1 7 6v2"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M5 4q0-2 2-2h10q2 0 2 2v18l-7-5-7 5Z"/></symbol>
+<symbol id="field" viewBox="0 0 24 24"><circle cx="5.5" cy="17.5" r="3.2"/><path d="M9 17.5h1q4 0 4-4V4m-4 4 4-4 4 4M3 3l5 5m0-5L3 8m14 7 5 5m0-5-5 5"/></symbol>
+<symbol id="phone" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="3"/><path d="M11 18h2"/></symbol>
+<symbol id="lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="12" rx="2"/><path d="M7 10V7a5 5 0 1 1 10 0v3m-5 5v2"/></symbol>
+<symbol id="life" viewBox="0 0 24 24"><path d="M3 13v-2a9 9 0 0 1 18 0v6q0 4-4 4h-5"/><rect x="3" y="11" width="4" height="7" rx="1.5"/><rect x="17" y="11" width="4" height="7" rx="1.5"/></symbol>
+</defs></svg>
+<header id="top"><div class="wrap">
+<a class="brand" href="../"><img width="36" height="36" src="../assets/mark.svg" alt=""><span>Snapbook</span></a>
+<nav class="toplinks" aria-label="Quick links">
+<a href="#report">Report a problem</a><a href="../privacy/">Privacy</a>
+<a class="back" href="../">Back to Snapbook <svg class="ico" aria-hidden="true"><use href="#arr"/></svg></a>
+</nav></div></header>
+<main>
+<section class="hero" aria-labelledby="heading"><div class="wrap">
+<div class="intro">
+<p class="label">Snapbook support</p>
+<h1 id="heading"><span>How can</span> we <em>help?</em></h1>
+<div class="searchbox" role="search" hidden>
+<svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.3"/><path d="m16 16 5.5 5.5"/></svg>
+<input id="search" aria-label="Search help articles" autocomplete="off" type="search" placeholder="Search help" enterkeyhint="search" autocapitalize="none" spellcheck="false" maxlength="130">
+<kbd aria-hidden="true">/</kbd>
+<button id="clear" type="button" aria-label="Clear search" hidden><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></svg></button>
+</div>
+</div>
+<svg class="headset" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 307" aria-hidden="true" focusable="false">
+<defs>
+<pattern id="dots" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(23)"><circle cx="1.7" cy="1.7" r="1.3" fill="#05142b"/></pattern>
+<pattern id="lights" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(23)"><circle cx="1.7" cy="1.7" r="1.15" fill="#8ab4fa"/></pattern>
+<linearGradient id="blue" x1="0" x2="1" y1="0" y2="0"><stop stop-color="#112243" stop-opacity="0"/><stop offset=".46" stop-color="#1746a8"/><stop offset="1" stop-color="#2056cd"/></linearGradient>
+<linearGradient id="ear" x1=".09" y1=".12" x2=".93" y2=".8"><stop stop-color="#2c4771"/><stop offset=".55" stop-color="#0a1a37"/><stop offset="1" stop-color="#142847"/></linearGradient>
+</defs>
+<path d="M-50 277 670-63h110v394H-22Z" fill="url(#blue)"/>
+<path d="m135 308 633-283v88L305 308Z" fill="#3678fd"/>
+<path d="M128 277 683 22v12L186 260Zm200 32 403-171-91 67-231 104Z" fill="#6396ff"/>
+<path d="M196 309 724 86v17L240 310Zm256-2 260-110v110Z" fill="#0a1d42"/>
+<path d="M16 191 471-6h77L16 225Z" fill="url(#lights)" opacity=".35"/>
+<path d="M170 309 710 57v94L342 309Z" fill="url(#dots)" opacity=".42"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M483 254q37-15 34-50t35-65l73-43" stroke="#fff8dc" stroke-width="3.6" stroke-dasharray="10 10"/>
+<path d="m578 100 28 1-12 24" stroke-width="4" stroke="#fff8dc"/>
+<path d="M99 178Q120 93 206 77" stroke="#83adff" stroke-dasharray="9 11" stroke-width="3"/>
+<path d="m115 63 18 17m-18 0 18-17m431 148 22 20m-22 0 22-20" stroke="#ffd249" stroke-width="5.4"/>
+<circle class="route-start" cx="94" cy="197" r="11" stroke="#bdd6ff" stroke-width="4"/>
+<circle cx="506" cy="41" r="12" stroke="#ffd249" stroke-width="5"/>
+</g>
+<!-- Original sideline headset. The route mark is the same one used by Snapbook. -->
+<g transform="translate(19 -3) rotate(10 314 156)" stroke="#071327" stroke-linejoin="round">
+<path d="M183 171C164 70 230 17 312 17s151 59 147 146l-24 17-22-9c4-63-34-110-98-110-61 0-98 42-96 105Z" fill="#0c2450" stroke-width="8"/>
+<path d="M195 156C176 67 247 28 308 30c72 2 123 52 119 132" fill="none" stroke="#87aefb" stroke-width="10"/>
+<path d="M184 136c-3-81 71-129 155-116 60 9 107 51 114 120l-26 15-7-35C402 57 351 36 297 40c-54 4-92 41-93 102Z" fill="#2356dd" stroke-width="5"/>
+<path d="M203 84c30-58 111-76 177-41-68-22-130 0-177 41" fill="#fff5d7" stroke="none"/>
+<path d="M208 80q32-46 94-49" fill="none" stroke="#fff9e8" stroke-width="4"/>
+<path d="M348 32q89 25 97 102l-19 9q-3-59-78-111" stroke="none" fill="url(#dots)"/>
+<path d="M213 121q4-57 76-64 62-8 105 40l8 20c-39-62-144-60-176 20l-12 6Z" stroke-width="6" fill="#1f3453"/>
+<path d="M241 82q34-26 94-16" stroke="#718aaf" stroke-width="3.5" fill="none"/>
+<path d="m184 121 25-6 17 69-37 2Z" stroke-width="6" fill="#d7e6ff"/>
+<path d="m186 133 23-6m-20 17 23-6m-20 17 22-5" fill="none" stroke-width="4"/>
+<g transform="rotate(-22 215 184)">
+<rect x="169" y="137" width="84" height="101" rx="38" fill="#3267eb" stroke-width="7"/>
+<path d="M181 174q4-30 29-31v91q-19-2-29-22" stroke="none" fill="#1a429d"/>
+<path d="M180 174q1-21 21-26" stroke="#fef1cf" fill="none" stroke-width="4"/>
+<rect x="202" y="136" width="63" height="102" rx="30" fill="#263a5c" stroke-width="7"/>
+<rect x="215" y="144" width="51" height="91" rx="25.5" fill="#0a1a31" stroke-width="4"/>
+<path d="M252 161q-14-4-16 16v22q2 17 13 16 15-20 3-54" fill="#040c1b" stroke-width="4"/>
+<path d="M213 169q5-24 28-24" fill="none" stroke-width="3.5" stroke="#7894b7"/>
+<path d="m178 197 19 10v11l-16-8Z" fill="#ffcd39" stroke-width="2"/>
+</g>
+<g transform="rotate(6 404 187)">
+<rect x="349" y="133" width="87" height="121" rx="39" fill="#223b61" stroke-width="8"/>
+<rect x="360" y="139" width="66" height="110" rx="31" fill="#0d203a" stroke-width="5"/>
+<path d="M355 189q-4-35 23-48" stroke="#8ea4c6" fill="none" stroke-width="4"/>
+<path d="M362 220q7 25 35 24" fill="none" stroke="#375384" stroke-width="4"/>
+<path d="M399 118q38 5 54 14 23 10 26 53 1 48-37 67l-39-2q-39-15-31-71 1-41 27-61Z" fill="#214eb1" stroke-width="7"/>
+<path d="M393 134q-18 26-16 76 18 33 44 36-27-54 4-114Z" fill="url(#dots)" stroke="none"/>
+<path d="M398 112q22-6 53 6l7 18-13 28-24-10 5-17-28-8Z" fill="#608afa" stroke-width="6"/>
+<path d="m409 117 32 7" stroke="#fff9ec" stroke-width="5"/>
+<path d="m419 131 14-5 24 8-8 22-22-3Z" stroke-width="4" fill="#e8effe"/>
+<ellipse cx="442" cy="197" rx="54" ry="63" fill="#2861eb" stroke-width="7"/>
+<path d="M396 180q10-49 59-35" fill="none" stroke="#e6eeff" stroke-width="5"/>
+<path d="M478 156q39 65-24 94l-30-4" stroke="#173f9a" stroke-width="7" fill="none"/>
+<ellipse cx="443" cy="198" rx="43" ry="50" fill="url(#ear)" stroke-width="4"/>
+<path d="M414 230q-29-42 8-71" fill="none" stroke="#5f8ae4" stroke-width="3"/>
+<path d="M446 245q35-9 35-52l-29 8-33 28Z" fill="url(#dots)" opacity=".56" stroke="none"/>
+<path transform="translate(418 171) scale(.64 .72)" fill="#ffd249" fill-rule="evenodd" stroke="none" d="M56 1 79 18 50 34l1.4-8H32a5.5 5.5 0 0 0 0 11h17a18 18 0 0 1 0 36H28a15 15 0 1 1 2.142-14H49a4.5 4.5 0 1 0 0-9H32a18.5 18.5 0 0 1 0-37h21.8ZM22.2 64a6.2 6.2 0 1 0-12.4 0 6.2 6.2 0 0 0 12.4 0"/>
+</g>
+<g fill="none" stroke-linecap="round">
+<path d="M407 233C368 292 305 289 220 279" stroke-width="21"/>
+<path d="M407 232C368 290 305 288 220 278" stroke-width="10" stroke="#49658d"/>
+<path d="M405 230C367 284 305 282 221 274" stroke-width="3.5" stroke="#d8e8ff"/>
+</g>
+<circle cx="406" cy="229" r="16" fill="#213962" stroke-width="5"/>
+<circle cx="406" cy="229" r="7" fill="#92b0dc" stroke-width="3"/>
+<g transform="rotate(4 200 276)">
+<rect x="212" y="267" width="36" height="25" rx="8" fill="#ffca35" stroke-width="5"/>
+<path d="M156 267q4-12 22-12l40 1q15 2 15 20 0 17-11 22l-53-3q-17-8-13-28Z" fill="#1b3354" stroke-width="7"/>
+<path d="M164 272q1-10 13-10l38 1" fill="none" stroke="#88a3c7" stroke-width="4"/>
+<path d="M165 276h60v12h-59Z" fill="url(#dots)" stroke="none"/>
+<path d="M201 258v36m10-35v36" fill="none" stroke-width="3"/>
+</g>
+</g>
+</svg>
+</div></section>
+<div class="wrap layout">
+<aside id="browse" hidden>
+<nav id="topics" aria-label="Browse topics">
+<p class="caption">Browse topics</p>
+<a class="row" href="#popular" data-short="Popular"><svg class="ico" aria-hidden="true"><use href="#star"/></svg>Popular questions</a>
+<a class="row" href="#account" data-short="Accounts"><svg class="ico" aria-hidden="true"><use href="#user"/></svg>Sign-in &amp; accounts</a>
+<a class="row" href="#notebook" data-short="Saves &amp; sync"><svg class="ico" aria-hidden="true"><use href="#book"/></svg>Saved plays &amp; sync</a>
+<a class="row" href="#football" data-short="Scout &amp; replay"><svg class="ico" aria-hidden="true"><use href="#field"/></svg>Scouting &amp; replays</a>
+<a class="row" href="#iphone" data-short="iPhone"><svg class="ico" aria-hidden="true"><use href="#phone"/></svg>iPhone &amp; TestFlight</a>
+<a class="row" href="#privacy" data-short="Privacy"><svg class="ico" aria-hidden="true"><use href="#lock"/></svg>Privacy &amp; deletion</a>
+</nav>
+<label id="topic-picker"><span class="sr">Browse help topics</span><select id="topics-mobile"></select><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></label>
+</aside>
+<div class="answers" id="answers" tabindex="-1">
+<section aria-labelledby="list-title">
+<h2 id="list-title">All questions</h2>
+<p class="sr" id="results" role="status"></p>
+<div id="questions">
+<details id="verification-code" data-topic="account" data-popular data-keywords="otp login signup confirmation expired invalid missing not received send no getting spam six digit email never arrived">
+<summary>Why haven’t I received my verification code?</summary>
+<ol><li>Check the email address you entered and look in your spam or junk folder.</li><li>In Snapbook, choose <strong>Sign in → Create free account → I have a verification code</strong>.</li><li>Enter your email, choose <strong>Resend code</strong> and use the newest code. After verification, sign in with your password.</li></ol>
+<p>If you’re resetting a password, request a reset code from <strong>Forgot password?</strong> instead. A signup code only verifies a new account.</p>
+</details>
+<details id="sync" data-topic="notebook" data-popular data-keywords="iphone web browser computer device lost missing recover restore disappear disappeared bookmarks notebook not showing saved plays find gone go working">
+<summary>Why aren’t my saved plays and notes syncing?</summary>
+<p>Check the original device before clearing anything. A guest save lives in that browser or on that iPhone.</p>
+<ol><li>Sign in to the same Snapbook account on both devices.</li><li>On the original device, open <strong>Account</strong>. If you saved as a guest, import the items you want. Choose <strong>Sync now</strong> and let pending edits finish.</li><li>On the second device, choose <strong>Account → Sync now</strong>, then open <strong>Saved</strong>. Review any conflicts before choosing a version.</li></ol>
+<p>On the web, <strong>return to the tab where you signed in</strong> to see your account saves. To check for items you haven’t imported, <a href="../#/saved">open guest saves in this browser</a>.</p>
+<p>Keep the original device signed in while it has unsent edits. Discarding them at sign-out can lose your latest changes.</p>
+</details>
+<details id="reset-password" data-topic="account" data-popular data-keywords="forgot forgotten cannot log in login recovery locked out change lost code email trouble access">
+<summary>How do I reset my password?</summary>
+<p>Choose <strong>Sign in → Forgot password?</strong> and enter the email you verified with Snapbook. Use the latest reset code from your inbox, set a new password and sign in again.</p>
+<p>Use 12–128 characters with uppercase and lowercase letters and a number. Avoid spaces. Enter passwords and codes only in Snapbook’s account screens.</p>
+</details>
+<details id="favorite-team" data-topic="football" data-popular data-keywords="favourite club default home matchup opponent switch sides star seattle team">
+<summary>How do I change my favorite team?</summary>
+<p>On iPhone, open <strong>Teams</strong>, select your team and tap the star. On the web, open <a href="../#/scout">Scouting</a>, choose your team and select <strong>Set as favorite</strong>. Choose <strong>Remove favorite team</strong> to clear it.</p>
+<p>To sync this change to your account, make it in the app or browser tab where you’re signed in.</p>
+<p>Your favorite sets the weekly report you open by default. Viewing a different team or switching sides in a shared report leaves that preference alone.</p>
+</details>
+<details id="update-iphone" data-topic="iphone" data-popular data-keywords="app logo beta install upgrade invitation test flight version build expired missing icon ios find phone team">
+<summary>How do I update Snapbook in TestFlight?</summary>
+<p>On the iPhone where you accepted your invitation, open <strong>TestFlight</strong>, find <strong>Snapbook: Football Tactics</strong> and tap <strong>Update</strong>. If you see <strong>Open</strong>, launch Snapbook and check <strong>Account → Help and storage</strong> for the version and build number.</p>
+<p>Update in place. Deleting the app first can remove guest saves. If no build appears, check that you’re using the Apple Account associated with the invitation.</p>
+<p>Look for the gold route on a dark background on your Home Screen. Snapbook uses illustrated helmets for teams.</p>
+</details>
+<details id="delete-account" data-topic="privacy" data-popular data-keywords="close erase remove permanently data account cancellation">
+<summary>How do I delete my Snapbook account?</summary>
+<p>Save anything you want to keep first. Sign in, open <strong>Account → Delete account</strong>, re-enter your password and confirm permanent deletion. Signing out or deleting the app leaves your account active.</p>
+<p>Once the service accepts your request, access closes permanently. Cleanup continues separately. Guest originals, downloads and disconnected devices may still hold copies. <a href="../privacy/#delete">Read the deletion policy</a> or <a href="#deletion-status">check how to follow your request</a>.</p>
+</details>
+<details id="create-account" data-topic="account" data-keywords="signup sign up register join free cost price sign in">
+<summary>Do I need an account, and how do I sign up?</summary>
+<p>You can read reports, explore plays and save items locally as a guest. A free account syncs your favorite team, bookmarks and private notes between the website and iPhone.</p>
+<p>Open <strong>Sign in → Create free account</strong>, enter an email address and password, then verify the code from your inbox. Sign in and select only the guest items you want to import.</p>
+</details>
+<details id="signed-out" data-topic="account" data-keywords="logged out login browser refresh reload guest offline expired session sign in again signed tab">
+<summary>Why did the website ask me to sign in again?</summary>
+<p>Switch back to the tab where you signed in. Opening Snapbook from a help link, reloading the website or closing the original tab can return you to guest mode. Sign in with the same email to reopen your notebook.</p>
+<p>On iPhone, reconnect to the internet if the private notebook stays closed after launch. Snapbook checks account access before displaying a stored account notebook.</p>
+</details>
+<details id="import" data-topic="notebook" data-keywords="migrate transfer copy move merge guest phone old new bookmark notes">
+<summary>Can I move guest saves into my account?</summary>
+<p>Sign in on the device that has the saves. Choose <strong>Import from this device</strong> on the web or <strong>Import from this iPhone</strong> in the app. You can return to the import option in <strong>Account</strong> when there are items to copy.</p>
+<p>Select the favorite, bookmarks and notes you want. To keep a guest note private to that device, select only its bookmark. Review any note replacement before confirming. The guest originals remain on the device.</p>
+</details>
+<details id="bookmark" data-topic="notebook" data-keywords="save saved play note bookmark remove unsave edit write delete">
+<summary>Why is a play still in Saved after I removed its bookmark?</summary>
+<p>A note can keep a play in <strong>Saved</strong> even after you remove its bookmark. In the app or tab with the note, open the play, edit the note, erase its text and save. Remove the bookmark too if you want the entry to disappear.</p>
+</details>
+<details id="conflicts" data-topic="notebook" data-keywords="sync conflict offline changes two devices unsent edits pending">
+<summary>Which note should I keep when two edits conflict?</summary>
+<p>Open <strong>Account</strong> and compare the device edit with the account copy. If both contain something useful, save a private copy of both before choosing. Keep the version you want, add any missing text and choose <strong>Sync now</strong>.</p>
+</details>
+<details id="historical-reports" data-topic="football" data-keywords="next week schedule opponent season 2026 2025 pregame cutoff historical matchup date no data small sample missing">
+<summary>Why is my weekly report marked historical?</summary>
+<p>The latest game in this website edition is dated <strong>December 28, 2026 (Week 16)</strong>. When there’s no upcoming matchup in the installed schedule, the weekly card opens a dated historical game.</p>
+<p>Pregame findings use only earlier dates in the same season. A season opener has no earlier sample. A short history limits which findings appear. <strong>Recap</strong> is separate and can show what happened in the game.</p>
+</details>
+<details id="check-evidence" data-topic="football" data-keywords="matchup keys study evidence links sample denominator qualifying snaps formation success rate third down coaching">
+<summary>How do I see the plays behind a scouting claim?</summary>
+<p>Open a <a href="../#/scout">weekly report</a>, choose a finding and select <strong>Break it down</strong>. Open a sample to see the qualifying snaps, then select a play for replay.</p>
+<p>Check the date range and the count under each rate. A run rate tells you how often a team ran. The first-down rate on those runs tells you how often they moved the chains.</p>
+</details>
+<details id="replay" data-topic="football" data-keywords="tracking video play diagram animation defense coverage dots film source clip timestamps key moments watch footage replay">
+<summary>What does the replay actually show?</summary>
+<p>Choose <strong>Recorded spots</strong> to see recorded field positions and outcomes. Moving paths and spacing are illustrations. A blank defensive side means the positions are unmapped.</p>
+<p>On iPhone, open <strong>Key moments</strong> below the replay when available. Read the actions in order and compare them with the diagram. Earlier versions may label this list <strong>Film timestamps</strong>.</p>
+<p>The <a href="../#/learn">Learn</a> drills use fictional situations for practice.</p>
+</details>
+<details id="edition" data-topic="football" data-keywords="this link cites another edition mismatch shared url cannot unavailable on this phone older version archive website">
+<summary>Why does my link say “Different edition”?</summary>
+<p>A shared play or report can point to a specific edition. The website and your iPhone may have different versions of the same game.</p>
+<ul><li>On the web, choose <strong>Open the cited edition</strong> to see the original evidence. This option appears only when Snapbook can find an archive.</li><li>Choose <strong>Open this edition</strong> to use the current version. A ruling, play description or example may have changed.</li><li>On iPhone, open the original link in a browser or <a href="#update-iphone">check for an app update</a>.</li></ul>
+<p>Compare the team, game date and cutoff before comparing reports.</p>
+</details>
+<details id="offline" data-topic="iphone" data-keywords="loading retry app frozen blank connection wifi airplane mode network">
+<summary>What can I use offline on iPhone?</summary>
+<p>The installed edition includes plays, scouting reports, diagrams and lessons. Guest saves stay local. Account access, syncing and web links need a connection.</p>
+<p>If a replay stops, use its retry option or reopen the play. Reconnect before signing out so pending account edits can sync.</p>
+</details>
+<details id="feedback" data-topic="iphone" data-keywords="contact reach bug report problem mistake wrong incorrect bad data correction issue crash testflight support">
+<summary>How do I send feedback about a play or the app?</summary>
+<p>If you’re testing the iPhone app, open <strong>TestFlight → Snapbook → Send Beta Feedback</strong>. For a football correction, include the team, week and public play link. For an app problem, include your build number and the steps that led to it. <a href="#report">Copy a report template</a>.</p>
+</details>
+<details id="deletion-status" data-topic="privacy" data-keywords="account data deletion status pending receipt remove erased deleted finished completed 30 days">
+<summary>How can I tell when account deletion is complete?</summary>
+<p>Return to the same iPhone app or browser where you made the request. Open <strong>Account</strong> on iPhone or <strong>Sign in</strong> on the web and choose <strong>Check deletion status</strong>. You can check the last request there for up to 30 days without signing in.</p>
+<p><strong>Pending</strong> means cleanup is still in progress. If the status is unavailable, reconnect and try again. An expired or missing receipt can’t confirm completion. Keep your receipt private.</p>
+</details>
+<details id="clear-guest" data-topic="privacy" data-keywords="erase delete guest data browser local remove saved plays storage reset restore recover back">
+<summary>How do I clear guest data from this device?</summary>
+<p>Import or copy anything you want to keep first. If you clear the only copy of a guest save, Snapbook can’t restore it.</p>
+<p>On iPhone, open <strong>Account → Help and storage → Clear guest items</strong> and confirm. On the web, you can remove individual saves and notes or clear site data for thesnapbook.com in your browser settings.</p>
+<p>If you see <strong>Retry cleanup</strong> on iPhone, tap it to finish removing older guest data. Keep the app open while it checks storage.</p>
+<p>Clearing site data can also remove pending web edits and the local deletion receipt. Sync first and finish checking any deletion request. Imported account copies and downloaded files stay separate.</p>
+</details>
+<details id="sharing" data-topic="privacy" data-keywords="personal private public links notebook email who can see notes share privacy questions">
+<summary>Can someone see my private notes through a shared link?</summary>
+<p>Snapbook’s public share links contain football details such as a team, matchup, play and edition. Your private notebook stays out of the link. Screenshots and exported files can include notes, so review them before sharing.</p>
+<p>Sign out before sharing a device. Read <a href="../privacy/">Privacy and account deletion</a> for details about storage and retention.</p>
+</details>
+</div>
+<div id="empty" hidden>
+<p>Try a shorter phrase like “reset password” or “saved plays.” You can also choose a topic or <a href="#report">report a problem</a>.</p>
+<button type="button" id="reset">Show popular questions</button>
+</div>
+</section>
+<section class="report" id="report" tabindex="-1" aria-labelledby="report-title">
+<div class="badge"><svg class="ico" aria-hidden="true"><use href="#life"/></svg></div>
+<div>
+<h2 id="report-title">Report a problem</h2>
+<p>Testing Snapbook on iPhone? Open <strong>TestFlight → Snapbook → Send Beta Feedback</strong>. Include what you tried and what happened. For a football correction, add the public play link.</p>
+<p>Leave out passwords, verification codes, deletion receipts and private notes. This page doesn’t send a report.</p>
+<button class="copy" type="button" id="copy" hidden><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v9q0 2 2 2h1"/></svg>Copy report template</button>
+<div id="copied" role="status"></div>
+<textarea readonly id="template" aria-label="Report template" rows="6">Device and operating system
+Snapbook version or browser
+Screen or public play link
+Steps to reproduce
+What I expected
+What happened</textarea>
+</div>
+</section>
+</div>
+</div>
+</main>
+<footer><div class="wrap">
+<a class="brand" href="../"><img width="30" height="30" src="../assets/mark.svg" alt=""><span>Snapbook</span></a>
+<nav class="footlinks" aria-label="More from Snapbook"><a href="../#/scout">Scouting</a><a href="../#/learn/terms">Football glossary</a><a href="../#/about">About &amp; credits</a><a href="../privacy/">Privacy</a><a href="#top">Back to top ↑</a></nav>
+</div></footer>
+<script>
+(() => {
+  const byId = id => document.getElementById(id)
+  const search = byId('search'), picker = byId('topics-mobile'), items = byId('questions')
+  const articles = Array.from(items.querySelectorAll('details'))
+  const links = Array.from(document.querySelectorAll('#topics a'))
+  const topics = new Map(links.map(a => [a.hash.slice(1), a.textContent.trim()]))
+  const article = id => articles.find(item => item.id === id)
+  const key = () => location.hash.slice(1)
+  // Native pickers truncate long text on narrow screens at large font sizes.
+  for (const link of links) picker.add(new Option(link.dataset.short || link.textContent.trim(), link.hash.slice(1)))
+  picker.add(new Option('Report issue', 'report'))
+  picker.add(new Option('Browse topics', 'choose'))
+  const placeholder = picker.lastElementChild
+  placeholder.hidden = true
+  placeholder.disabled = true
+
+  const omit = new Set('a about am an and are can cannot did do does for from get got has have help how i im in is it me my not of on or the this to us what when where why with you'.split(' '))
+  function words(text) {
+    return text.toLowerCase().replace(/[’']/g,'').replace(/\b(?:log|sign)[ -]?in\b/g,'login')
+      .replace(/\bsign[ -]?up\b/g,'signup').replace(/\bfavourite/g,'favorite')
+      .replace(/\bsync(?:ing|ed|s)?\b/g,'sync').replace(/\bdelet(?:e|ed|ing|ion)\b/g,'delete')
+      .replace(/\b(?:cant|didnt|doesnt|isnt|arent|wasnt|hasnt|havent|wont)\b/g,' ')
+      .replace(/\bweek\s+\d{1,2}\b/g,'week')
+      .replace(/\b(?:saved?|saves)\b/g,'save').replace(/\b(notes?|bookmarks?|plays?|favorites?)\b/g, w => w.replace(/s$/, ''))
+      .split(/[^a-z0-9]+/).filter(word => word && !omit.has(word))
+  }
+  const index = articles.map(item => ({
+    item, title: words(item.querySelector('summary').textContent),
+    aliases: words(item.dataset.keywords), text: words(item.textContent)
+  }))
+  // A regular fragment link also supports the browser's Copy Link and Share menus.
+  for (const item of articles) {
+    const link = document.createElement('a')
+    link.href = '#' + item.id
+    link.className = 'permalink'
+    link.textContent = 'Link to this answer'
+    link.setAttribute('aria-label', 'Link to this answer — ' + item.querySelector('summary').textContent)
+    item.append(link)
+  }
+  function score(entry, terms) {
+    let rank = 0
+    for (const term of terms) {
+      // Match partial words while typing, without matching "back" in "feedback".
+      const matches = word => word.startsWith(term)
+      if (entry.title.some(matches)) rank += 6
+      else if (entry.aliases.some(matches)) rank += 3
+      else if (entry.text.some(matches)) rank += 1
+      else return 0
+    }
+    return rank
+  }
+  function render(topic, query = '', selected) {
+    const filtering = query.trim().length > 0
+    const terms = words(query)
+    let list
+    if (filtering) {
+      list = index.map(entry => ({item: entry.item, rank: score(entry, terms)}))
+        .filter(entry => entry.rank > 0).sort((a,b) => b.rank-a.rank).map(entry => entry.item)
+    } else {
+      list = articles.filter(item => topic === 'popular' ? item.hasAttribute('data-popular') : item.dataset.topic === topic)
+    }
+    for (const item of articles) {
+      item.hidden = !list.includes(item)
+      item.open = item === selected
+    }
+    for (const item of list) items.append(item)
+    for (const a of links) {
+      if (!filtering && a.hash.slice(1) === topic) a.setAttribute('aria-current', 'true')
+      else a.removeAttribute('aria-current')
+    }
+    picker.value = filtering || key() === 'report' ? 'choose' : topic
+    byId('list-title').textContent = filtering ? (list.length ? 'Search results' : 'No matches') : topics.get(topic)
+    byId('results').textContent = list.length + (list.length === 1 ? ' question' : ' questions') + (filtering ? ' found' : ' in ' + topics.get(topic))
+    byId('empty').hidden = list.length > 0
+    items.hidden = !list.length
+    byId('clear').hidden = !query
+    document.querySelector('kbd').hidden = !!query
+  }
+  function jump() {
+    const id = key()
+    if (['top','answers','report'].includes(id)) {
+      const active = links.find(a => a.hasAttribute('aria-current'))
+      picker.value = id === 'report' || !active ? 'choose' : active.hash.slice(1)
+      if (id === 'report') {
+        byId('report').focus({preventScroll:true})
+        byId('report').scrollIntoView({block:'start'})
+      }
+      return
+    }
+    const selected = article(id)
+    const topic = selected ? selected.dataset.topic : (topics.has(id) ? id : 'popular')
+    search.value = ''
+    render(topic, '', selected)
+    if (selected) {
+      selected.querySelector('summary').focus({preventScroll:true})
+      selected.scrollIntoView({block:'start'})
+    } else if (id && document.querySelector('.layout').getBoundingClientRect().top < -15) {
+      document.querySelector('.layout').scrollIntoView({block:'start'})
+    }
+  }
+  function choose(id) {
+    if (id === key()) jump()
+    else location.hash = id
+  }
+  links.forEach(a => a.addEventListener('click', e => {
+    if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+      e.preventDefault()
+      choose(a.hash.slice(1))
+    }
+  }))
+  picker.addEventListener('change', () => choose(picker.value))
+  addEventListener('hashchange', jump)
+  function clearSearch() {
+    search.value = ''
+    const id = key()
+    render(topics.has(id) ? id : (article(id)?.dataset.topic || 'popular'))
+    search.focus()
+  }
+  search.addEventListener('input', () => {
+    if (search.value.trim()) render('popular',search.value)
+    else {
+      const id = key()
+      render(topics.has(id) ? id : (article(id)?.dataset.topic || 'popular'))
+    }
+  })
+  byId('clear').addEventListener('click', clearSearch)
+  byId('reset').addEventListener('click', () => {
+    choose('popular')
+    search.focus()
+  })
+  document.addEventListener('keydown', e => {
+    if (e.altKey || e.metaKey || e.ctrlKey) return
+    if (e.key === '/' && !/INPUT|SELECT|TEXTAREA/.test(e.target.tagName)) {
+      e.preventDefault()
+      search.focus()
+    } else if (e.target === search && e.key === 'Escape' && search.value) {
+      e.preventDefault()
+      clearSearch()
+    } else if (e.target === search && e.key === 'Enter' && !e.isComposing) {
+      // Cancel the default activation before moving focus to a native disclosure.
+      e.preventDefault()
+      const first = items.querySelector('details:not([hidden])')
+      if (first) {
+        first.open = true
+        first.querySelector('summary').focus()
+        first.scrollIntoView({block:'nearest'})
+      } else byId('reset').focus()
+    }
+  })
+  const template = byId('template')
+  byId('copy').addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(template.value)
+      byId('copied').textContent = 'Template copied. Paste it into your feedback.'
+      template.hidden = true
+    } catch {
+      template.hidden = false
+      template.focus()
+      template.select()
+      byId('copied').textContent = 'Select and copy the template below.'
+    }
+  })
+  document.querySelector('.searchbox').hidden = false
+  byId('browse').hidden = false
+  byId('copy').hidden = false
+  template.hidden = true
+  render('popular')
+  jump()
+})()
+</script>
+</body></html>

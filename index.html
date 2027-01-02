@@ -7,7 +7,7 @@
 <meta name="color-scheme" content="dark">
 <meta name="description" content="Every team. Every snap. Every adjustment. Study NFL formations, search plays, compare team tendencies and explore illustrated replays with Snapbook.">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; script-src 'self' 'sha256-/FO1CSJsvC65IxqZRl3Yb/1XKwgVzucXZqBY8julE7A='; style-src 'self' 'unsafe-inline'; object-src 'none'; connect-src 'self' https://ikdzqdojhj.execute-api.us-east-1.amazonaws.com https://cognito-idp.us-east-1.amazonaws.com https://westus2-2.in.applicationinsights.azure.com; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; script-src 'self' 'sha256-/FO1CSJsvC65IxqZRl3Yb/1XKwgVzucXZqBY8julE7A=' 'sha256-13qH5+3MoDtNLYbTLFnj28a8dkmqpxbFcMsBsymlne8='; style-src 'self' 'unsafe-inline'; object-src 'none'; connect-src 'self' https://ikdzqdojhj.execute-api.us-east-1.amazonaws.com https://cognito-idp.us-east-1.amazonaws.com https://westus2-2.in.applicationinsights.azure.com; base-uri 'none'; form-action 'none'">
 <meta property="og:title" content="Snapbook — The living playbook of professional football">
 <meta property="og:type" content="website">
 <meta property="og:description" content="Every team. Every snap. Every adjustment. Explore plays, team tendencies and film studies from all 32 teams.">
@@ -56,5 +56,32 @@ if(location.origin==='https://thesnapbook.com'&&['/','/index.html'].includes(loc
 <footer id="footer"></footer>
 <dialog id="dialog" aria-labelledby="modal-title"></dialog>
 <div id="notice" role="status" aria-live="polite"></div>
+<script id="web-support">// The website replaces the contents of these two containers when it navigates
+// or switches account screens. The portable reader and iPhone share site.js.
+(() => {
+  function attach(id, selector, destination) {
+    const container = document.getElementById(id)
+    function addLink() {
+      const privacy = container.querySelector(selector)
+      if (!privacy || container.querySelector('a[data-support]')) return
+      const link = document.createElement('a')
+      link.dataset.support = ''
+      link.textContent = 'Support'
+      link.href = destination
+      link.target = '_blank'
+      link.rel = 'noopener noreferrer'
+      if (privacy.parentElement.classList.contains('auth-foot')) {
+        privacy.parentElement.style.flexWrap = 'wrap'
+      }
+      privacy.before(link)
+    }
+    // Observe only direct replacements. No form values or edits are read.
+    new MutationObserver(addLink).observe(container, {childList: true})
+    addLink()
+  }
+  attach('footer', '.footlinks > a[href="https://thesnapbook.com/privacy/"]', './support/')
+  attach('dialog', ':is(.auth-foot, .account-actions) > a[href="https://thesnapbook.com/privacy/"]', './support/#account')
+})()
+</script>
 </body>
 </html>
